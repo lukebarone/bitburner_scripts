@@ -27,6 +27,13 @@ def entry_point(triangle: list) -> int:
     ... [6,5,7],
     ... [4,1,8,3]])
     11
+
+    >>> entry_point(
+    ... [4],
+    ... [6,1],
+    ... [8,9,9],
+    ... [2,2,1,8])
+    15
     """
     previous_array = triangle[0]
 
